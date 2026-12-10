@@ -1,0 +1,6 @@
+{
+  "name": "Athenaeum Catalog",
+  "description": "Library Management System with persisted filters, bookmarks, session search, schema migrations, cross-tab synchronization, and offline action queueing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

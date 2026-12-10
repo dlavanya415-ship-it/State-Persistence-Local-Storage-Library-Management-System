@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "supportedLegacyVersions": [1, 2],
+  "namespaces": {
+    "localStorage": {
+      "filters": "athenaeum:v3:filters",
+      "bookmarks": "athenaeum:v3:bookmarks",
+      "loans": "athenaeum:v3:loans",
+      "customBooks": "athenaeum:v3:customBooks",
+      "offlineQueue": "athenaeum:v3:offlineQueue",
+      "legacyFilterKeys": [
+        "library_filters",
+        "athenaeum_filters_v1",
+        "athenaeum:v2:filters"
+      ],
+      "legacyBookmarkKeys": [
+        "library_bookmarks",
+        "athenaeum_bookmarks_v1",
+        "athenaeum:v2:bookmarks"
+      ]
+    },
+    "sessionStorage": {
+      "searchQuery": "athenaeum:v3:session:search",
+      "legacySearchKeys": [
+        "library_search",
+        "athenaeum_search_v1",
+        "athenaeum:v2:session:search"
+      ]
+    }
+  },
+  "limits": {
+    "maxSearchLength": 120,
+    "maxBookTitleLength": 140,
+    "maxAuthorLength": 100,
+    "maxIsbnLength": 24,
+    "maxCallNumberLength": 32,
+    "maxItemIdLength": 64,
+    "maxBookmarks": 50,
+    "maxCustomBooks": 50,
+    "maxOfflineQueueItems": 100,
+    "maxSerializedBytes": 32768,
+    "minPublicationYear": 1450,
+    "maxPublicationYear": 2100,
+    "allowedGenres": [
+      "All",
+      "Computer Science",
+      "Architecture",
+      "Literature",
+      "Mathematics",
+      "History",
+      "Philosophy",
+      "Physics",
+      "Design"
+    ],
+    "allowedSorts": [
+      "title-asc",
+      "title-desc",
+      "author-asc",
+      "year-desc",
+      "year-asc",
+      "call-number-asc"
+    ],
+    "allowedAvailabilityFilters": [
+      "all",
+      "available",
+      "checked-out"
+    ]
+  },
+  "defaults": {
+    "filters": {
+      "genre": "All",
+      "sort": "title-asc",
+      "bookmarkedOnly": false,
+      "availability": "all"
+    },
+    "searchQuery": "",
+    "bookmarks": [],
+    "loans": [],
+    "customBooks": [],
+    "offlineQueue": []
+  }
+}
